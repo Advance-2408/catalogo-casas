@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "title": "Apartamento Moderno en Surco",
+    "image": "imagenes/05.jpg",
+    "description": "Amplio apartamento con vista a la ciudad y acabados modernos.",
+    "year": 2018,
+    "size": "120 m²",
+    "type": "Departamento",
+    "location": "Surco, Lima",
+    "price": "S/ 450,000",
+    "amenities": ["Piscina", "Gimnasio", "Seguridad 24h"],
+    "description": "Este apartamento cuenta con 3 dormitorios, 2 baños, cocina equipada y sala amplia. Perfecto para familias."
+  },
+  {
+    "id": 2,
+    "title": "Departamento céntrico en Surco",
+    "image": "imagenes/06.jpg",
+    "description": "Ubicado en el corazón de Surco, cerca de todo.",
+    "year": 2015,
+    "size": "95 m²",
+    "type": "Departamento",
+    "location": "Surco, Lima",
+    "price": "S/ 380,000",
+    "amenities": ["Ascensor", "Estacionamiento", "Sala comunal"],
+    "description": "Ideal para quienes buscan vivir cerca de tiendas, restaurantes y parques."
+  },
+  {
+    "id": 3,
+    "title": "Apartamento familiar en Surco",
+    "image": "imagenes/07.jpg",
+    "description": "Zona tranquila y segura, ideal para familias.",
+    "year": 2020,
+    "size": "140 m²",
+    "type": "Departamento",
+    "location": "Surco, Lima",
+    "price": "S/ 520,000",
+    "amenities": ["Parque infantil", "Seguridad", "Estacionamiento doble"],
+    "description": "3 dormitorios, 3 baños, cocina amplia y balcón con vista al parque."
+  },
+  {
+    "id": 4,
+    "title": "Penthouse en Surco",
+    "image": "imagenes/08.jpg",
+    "description": "Penthouse con terraza y vista al mar.",
+    "year": 2019,
+    "size": "180 m²",
+    "type": "Penthouse",
+    "location": "Surco, Lima",
+    "price": "S/ 850,000",
+    "amenities": ["Terraza", "Jacuzzi", "Seguridad 24h"],
+    "description": "Espacioso penthouse con terraza privada, ideal para quienes buscan lujo y comodidad."
+  }
+]

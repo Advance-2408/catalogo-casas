@@ -1,0 +1,54 @@
+[
+  {
+    "id": 1,
+    "title": "Casa Moderna en Surco",
+    "image": "imagenes/01.jpg",
+    "description": "Una casa moderna con diseño minimalista y jardín amplio",
+    "year_built": 2019,
+    "type": "Moderna",
+    "price": "S/250,000",
+    "size": "150 m²",
+    "location": "Santiago de Surco",
+    "features": ["3 habitaciones", "2 baños", "Garaje para 1 auto", "Jardín"],
+    "synopsis": "Esta casa ofrece un estilo de vida contemporáneo con espacios abiertos, mucha luz natural y acabados de alta calidad. Ideal para familias que buscan comodidad y diseño."
+  },
+  {
+    "id": 2,
+    "title": "Casa Rústica en Surco",
+    "image": "imagenes/02.jpg",
+    "description": "Acogedora casa rústica rodeada de la naturaleza",
+    "year_built": 2005,
+    "type": "Rústica",
+    "price": "S/180,000",
+    "size": "120 m²",
+    "location": "Santiago de Surco",
+    "features": ["2 habitaciones", "1 baño", "Terraza"],
+    "synopsis": "Perfecta para quienes buscan tranquilidad y contacto con la naturaleza. Dispone de amplios espacios exteriores y un ambiente cálido y acogedor."
+  },
+  {
+    "id": 3,
+    "title": "Casa Contemporanea en Surco",
+    "image": "imagenes/03.jpg",
+    "description": "Moderno apartamento en el corazón de Surco",
+    "year_built": 2017,
+    "type": "Contemporanea",
+    "price": "S/300,000",
+    "size": "90 m²",
+    "location": "Santiago de Surco",
+    "features": ["2 habitaciones", "2 baños", "Balcony", "Seguridad 24h"],
+    "synopsis": "Ubicado cerca de todo, ideal para profesionales o parejas jóvenes que desean vivir con todas las comodidades urbanas."
+  },
+  {
+    "id": 4,
+    "title": "Casa de Lujo en Surco",
+    "image": "imagenes/04.jpg",
+    "description": "Exclusiva casa de Lujo con amplio jardin, en medio de la naturaleza",
+    "year_built": 2023,
+    "type": "De Lujo",
+    "price": "S/750,000",
+    "size": "500 m²",
+    "location": "Santiago de Surco",
+    "features": ["5 habitaciones", "4 baños", "Piscina", "jardin amplio"],
+    "synopsis": "Disfruta del lujo y la privacidad en casa de Lujo con tecnologia avanzada y acabados premium. Perfecta para familias que buscan lo mejor."
+  }
+]
